@@ -19,7 +19,7 @@
     "answeredAt": "2026-11-12"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/events/443/": {
-    "pageHash": "8c7453cef5cd73c1c8d8711a37aef71f16a545a8d20defe3d711f4e8e51126da",
+    "pageHash": "08a8cb800a8e28e74b0f984b27f8d2a9a193beaa1a0e574482d1c26236ca1904",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -33,12 +33,12 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "尚、第２回目の販売は、2026年12月1日（火）の13：00から販売を開始します。",
-      "summary": "No change: the page confirms the second parking sale opens December 1, 2026 at 13:00 JST, matching the current rule; the first sale (from September 10) has sold out."
+      "summary": "No change: the page says the first sale (from September 10) sold out and the second sale opens December 1, 2026 at 13:00 JST, which matches the current rule."
     },
-    "answeredAt": "2026-11-30"
+    "answeredAt": "2026-12-01"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/": {
-    "pageHash": "8e3e7a8c9a7ad8c9a86685b78ecf23a138e84f4f648f1bc4a63eecd84f1958e5",
+    "pageHash": "deb36a6b384186d16266ed41f60ab2b045a893f29e7a60bfc31438609c5fe7a9",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -51,10 +51,10 @@
       "resultsDay": null,
       "paymentDay": null,
       "checkFromDaysBefore": null,
-      "evidenceQuote": "2027年 第41回白川郷ライトアップ 普通車駐車場予約（第１回目 9/10～）は、完売しました。",
-      "summary": "No change: the page only says the first round of car parking reservations (from 9/10) has sold out and states no time or schedule for later rounds, so it neither confirms nor contradicts the current December 1, 13:00 opening, which may be a later round."
+      "evidenceQuote": "ライトアップイベント 普通車駐車場予約（第2回目 12/1～）は、完売しました。",
+      "summary": "No change: the page shows the December 1 parking sale has sold out, which matches the current rule, and it gives no new release dates or times."
     },
-    "answeredAt": "2026-11-30"
+    "answeredAt": "2026-12-01"
   },
   "kirby-cafe:https://kirbycafe.jp/cafe/": {
     "pageHash": "bae501c8076b0a32f122f7017a03135f3f5a1b9fcd4679cda5655b271175baa9",
@@ -76,7 +76,7 @@
     "answeredAt": "2026-11-14"
   },
   "toyosu-tuna-auction:https://toyosu.jcdlotterysite.jp/index_en": {
-    "pageHash": "4b3998533cde91635048d5a70eed6a12bba9cd9d019d0eb34c84856438f4d60a",
+    "pageHash": "d8968df4d3cc7fc1c58fbc2226adfa7b159bf8f81071494d00f75e03f10bca8e",
     "ruleHash": "3c4d22bd48a718e76b6c558c93e2524d036801525db31b0f1aad06ecc530d347",
     "extraction": {
       "ruleChanged": false,
@@ -90,9 +90,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "",
-      "summary": "The page lists announcements (December results available, January applications pending) but states no entry period dates or release rule, so no change can be confirmed."
+      "summary": "The page announces a January tour lottery with application acceptance pending but gives no entry period dates or times, so no release rule change can be confirmed."
     },
-    "answeredAt": "2026-11-21"
+    "answeredAt": "2026-12-01"
   },
   "nintendo-museum:https://museum.nintendo.com/en/guide/visit-flow/": {
     "pageHash": "0c1d74576eb15cf9f5aacd315a7bcc953a67e6941304bb3b30319fe94c1d4441",
@@ -114,26 +114,26 @@
     "answeredAt": "2026-11-12"
   },
   "kabukiza:https://www.kabuki-bito.jp/theaters/kabukiza/": {
-    "pageHash": "4c8ffd9268e673170dfb5175505297802dda9818ab762a59100e421353a13bcc",
+    "pageHash": "83e0a0ac0ebac1b5d096a012fdcc73ac09e08bba70558a521197f4d19e9f2fc8",
     "ruleHash": "5ce02f0fe359fd733be878e35ab730bd9cb7d4b3d1c44b1beedf44d07479184b",
     "extraction": {
-      "ruleChanged": false,
-      "ruleType": "unknown",
-      "day": null,
+      "ruleChanged": true,
+      "ruleType": "monthly",
+      "day": 14,
       "time": null,
-      "monthsAhead": null,
+      "monthsAhead": 1,
       "windowStartDay": null,
       "days": null,
       "resultsDay": null,
       "paymentDay": null,
       "checkFromDaysBefore": null,
-      "evidenceQuote": "12月14日（月）チケット発売予定",
-      "summary": "No change: the page lists the January 2027 program going on sale on December 14 and shows December 2026 tickets already on sale, both matching the current rule, and gives no sale date for later programs."
+      "evidenceQuote": "1月14日（木）チケット発売予定",
+      "summary": "The page adds a sale date not in the current rule: the February 2027 program (Feb 2–26) goes on sale January 14, matching the existing 14th-of-the-prior-month pattern, though the page gives no time; the December and January dates are unchanged."
     },
-    "answeredAt": "2026-11-25"
+    "answeredAt": "2026-12-01"
   },
   "kabukiza:https://www.kabukiweb.net/theatres/kabukiza/": {
-    "pageHash": "644946bd4403e3f15003f8c6aff8f6a82d91aaaa1c0ffa36ba4058ffaf727c73",
+    "pageHash": "1a7b0f2fd1b92672a03e61a4783aba7b87e67752edabc1b6b7201c016856a38c",
     "ruleHash": "5ce02f0fe359fd733be878e35ab730bd9cb7d4b3d1c44b1beedf44d07479184b",
     "extraction": {
       "ruleChanged": false,
@@ -147,9 +147,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "On sale: from Dec 14 (Mon), 2026 10:00 AM(JST)",
-      "summary": "No change: the page's on-sale dates match the current rule (December 2026 program from Nov 14, 2026 and January 2027 program from Dec 14, 2026, both at 10:00 JST), and no sale dates are given for February 2027 onward."
+      "summary": "No change: the page's sale dates for the December 2026 program (Nov 14, 10:00 JST) and the January 2027 program (Dec 14, 10:00 JST) match the current rule, and no sale dates are given for February 2027 or later."
     },
-    "answeredAt": "2026-11-26"
+    "answeredAt": "2026-12-01"
   },
   "ghibli-park:https://ghibli-park.jp/en/ticket/": {
     "pageHash": "5865fa303cbd4db9f06a0d5701883a46cccd5caf7d3be80032f3e650eb5d655e",
@@ -207,5 +207,62 @@
       "summary": "No change: tickets still go on sale at 10:00 JST on the 10th of each month for the following month."
     },
     "answeredAt": "2026-11-21"
+  },
+  "jr-east-train-reservation:https://www.jrhokkaido.co.jp/global/english/ticket/reservation/index.html": {
+    "pageHash": "0f274c4911ffe5d2a26f9deb90192846de1bac9bb3b1d0499834f1da1b576021",
+    "ruleHash": "4b3de8606de04c0c2ee86a4e45d09d945e1ab426a5e8902ef6e668f61bee00e9",
+    "extraction": {
+      "ruleChanged": false,
+      "ruleType": "months_before",
+      "day": null,
+      "time": "10:00",
+      "monthsAhead": 1,
+      "windowStartDay": null,
+      "days": null,
+      "resultsDay": null,
+      "paymentDay": null,
+      "checkFromDaysBefore": null,
+      "evidenceQuote": "10 am (JST) one month before the boarding date until 6 minutes before departure time",
+      "summary": "No change: the page still states that reservations open at 10:00 JST one month before the boarding date, which matches the current rule."
+    },
+    "answeredAt": "2026-12-01"
+  },
+  "kyoto-imperial-villas:https://kyoto-gosho.kunaicho.go.jp/shugakuin-rikyu/visit": {
+    "pageHash": "16a36d01939e907dea6af865c90e88225ba0352a2fdc74b68b5051ee6bcc2730",
+    "ruleHash": "711e2065f9a7654e021c9ba83db49f2dbe60ba2c9eaef48789fcbbec77b9fd78",
+    "extraction": {
+      "ruleChanged": false,
+      "ruleType": "unknown",
+      "day": null,
+      "time": null,
+      "monthsAhead": null,
+      "windowStartDay": null,
+      "days": null,
+      "resultsDay": null,
+      "paymentDay": null,
+      "checkFromDaysBefore": null,
+      "evidenceQuote": "",
+      "summary": "The page shows only a calendar and links to the application guidelines, and states no release rule, so no change can be confirmed."
+    },
+    "answeredAt": "2026-12-01"
+  },
+  "kyoto-imperial-villas:https://kyoto-gosho.kunaicho.go.jp/sento-gosho/visit": {
+    "pageHash": "3b531fdfa4895ac695f329609af78a42b6361889781f00c1d83bea9cdb8a249f",
+    "ruleHash": "711e2065f9a7654e021c9ba83db49f2dbe60ba2c9eaef48789fcbbec77b9fd78",
+    "extraction": {
+      "ruleChanged": false,
+      "ruleType": "unknown",
+      "day": null,
+      "time": null,
+      "monthsAhead": null,
+      "windowStartDay": null,
+      "days": null,
+      "resultsDay": null,
+      "paymentDay": null,
+      "checkFromDaysBefore": null,
+      "evidenceQuote": "",
+      "summary": "The page shows only a calendar and links to the application guidelines; it does not state when reservations open, so no change was detected."
+    },
+    "answeredAt": "2026-12-01"
   }
 }
