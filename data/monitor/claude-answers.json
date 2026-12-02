@@ -19,7 +19,7 @@
     "answeredAt": "2026-11-12"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/events/443/": {
-    "pageHash": "08a8cb800a8e28e74b0f984b27f8d2a9a193beaa1a0e574482d1c26236ca1904",
+    "pageHash": "7926e6200978a60f77478118d2825c75356ed050fb9bac4e63712d3597a12666",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -33,12 +33,12 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "尚、第２回目の販売は、2026年12月1日（火）の13：00から販売を開始します。",
-      "summary": "No change: the page says the first sale (from September 10) sold out and the second sale opens December 1, 2026 at 13:00 JST, which matches the current rule."
+      "summary": "No change: the page says the second round of standard-car parking reservations opens December 1, 2026 at 13:00 JST, matching the current rule (the first round, which opened September 10, has sold out)."
     },
-    "answeredAt": "2026-12-01"
+    "answeredAt": "2026-12-02"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/": {
-    "pageHash": "deb36a6b384186d16266ed41f60ab2b045a893f29e7a60bfc31438609c5fe7a9",
+    "pageHash": "69457df39a4f92bea493e45be7cf08b3fe357d3b1854822f9414042c68790e4e",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -52,9 +52,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "ライトアップイベント 普通車駐車場予約（第2回目 12/1～）は、完売しました。",
-      "summary": "No change: the page shows the December 1 parking sale has sold out, which matches the current rule, and it gives no new release dates or times."
+      "summary": "The page only says the second round of regular-car parking reservations, from 12/1, has sold out; this matches the current December 1 opening, and no new release rule or time is stated."
     },
-    "answeredAt": "2026-12-01"
+    "answeredAt": "2026-12-02"
   },
   "kirby-cafe:https://kirbycafe.jp/cafe/": {
     "pageHash": "bae501c8076b0a32f122f7017a03135f3f5a1b9fcd4679cda5655b271175baa9",
@@ -76,23 +76,23 @@
     "answeredAt": "2026-11-14"
   },
   "toyosu-tuna-auction:https://toyosu.jcdlotterysite.jp/index_en": {
-    "pageHash": "d8968df4d3cc7fc1c58fbc2226adfa7b159bf8f81071494d00f75e03f10bca8e",
+    "pageHash": "0414d09212f3c4378398033cbb0e7540d08819c761fc887c107b86daf48b19b0",
     "ruleHash": "3c4d22bd48a718e76b6c558c93e2524d036801525db31b0f1aad06ecc530d347",
     "extraction": {
-      "ruleChanged": false,
-      "ruleType": "unknown",
-      "day": null,
-      "time": null,
-      "monthsAhead": null,
+      "ruleChanged": true,
+      "ruleType": "lottery",
+      "day": 2,
+      "time": "15:00",
+      "monthsAhead": 1,
       "windowStartDay": null,
       "days": null,
-      "resultsDay": null,
+      "resultsDay": 17,
       "paymentDay": null,
       "checkFromDaysBefore": null,
-      "evidenceQuote": "",
-      "summary": "The page announces a January tour lottery with application acceptance pending but gives no entry period dates or times, so no release rule change can be confirmed."
+      "evidenceQuote": "2026/12/02(Wed)15:00 ～ 2026/12/08(Tue)23:59",
+      "summary": "The page lists a lottery entry period of 2 Dec 2026 15:00 to 8 Dec 2026 23:59 JST, with winners announced 17 Dec 2026 18:00; this replaces the estimated 1 Dec 2026 opening, though the page does not say which tour month it covers (likely January 2027)."
     },
-    "answeredAt": "2026-12-01"
+    "answeredAt": "2026-12-02"
   },
   "nintendo-museum:https://museum.nintendo.com/en/guide/visit-flow/": {
     "pageHash": "0c1d74576eb15cf9f5aacd315a7bcc953a67e6941304bb3b30319fe94c1d4441",
@@ -114,7 +114,7 @@
     "answeredAt": "2026-11-12"
   },
   "kabukiza:https://www.kabuki-bito.jp/theaters/kabukiza/": {
-    "pageHash": "83e0a0ac0ebac1b5d096a012fdcc73ac09e08bba70558a521197f4d19e9f2fc8",
+    "pageHash": "1497e6fe3343345847a156695f38d788a10eb8a4cb935c6b5177056c77c9a339",
     "ruleHash": "5ce02f0fe359fd733be878e35ab730bd9cb7d4b3d1c44b1beedf44d07479184b",
     "extraction": {
       "ruleChanged": true,
@@ -128,12 +128,12 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "1月14日（木）チケット発売予定",
-      "summary": "The page adds a sale date not in the current rule: the February 2027 program (Feb 2–26) goes on sale January 14, matching the existing 14th-of-the-prior-month pattern, though the page gives no time; the December and January dates are unchanged."
+      "summary": "The page adds a sale date not in the current rule: the February 2027 program (Feb 2–26, 2027) goes on sale January 14, 2027, with no time given; the existing December and January entries still match."
     },
-    "answeredAt": "2026-12-01"
+    "answeredAt": "2026-12-02"
   },
   "kabukiza:https://www.kabukiweb.net/theatres/kabukiza/": {
-    "pageHash": "1a7b0f2fd1b92672a03e61a4783aba7b87e67752edabc1b6b7201c016856a38c",
+    "pageHash": "cda52541ba58533c619350437c95e21f1e20917ebd089b3ec35a0430cdc23d01",
     "ruleHash": "5ce02f0fe359fd733be878e35ab730bd9cb7d4b3d1c44b1beedf44d07479184b",
     "extraction": {
       "ruleChanged": false,
@@ -146,10 +146,10 @@
       "resultsDay": null,
       "paymentDay": null,
       "checkFromDaysBefore": null,
-      "evidenceQuote": "On sale: from Dec 14 (Mon), 2026 10:00 AM(JST)",
-      "summary": "No change: the page's sale dates for the December 2026 program (Nov 14, 10:00 JST) and the January 2027 program (Dec 14, 10:00 JST) match the current rule, and no sale dates are given for February 2027 or later."
+      "evidenceQuote": "On sale: from Dec 14 (Mon), 2026 10:00 AM(JST) 2026:12:14:10:00:00",
+      "summary": "No change: the page's sale dates for December 2026 (Nov 14, 10:00 JST) and January 2027 (Dec 14, 10:00 JST) match the current rule, and no sale dates are listed yet for February 2027 or later programs."
     },
-    "answeredAt": "2026-12-01"
+    "answeredAt": "2026-12-02"
   },
   "ghibli-park:https://ghibli-park.jp/en/ticket/": {
     "pageHash": "5865fa303cbd4db9f06a0d5701883a46cccd5caf7d3be80032f3e650eb5d655e",
