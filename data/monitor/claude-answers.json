@@ -19,7 +19,7 @@
     "answeredAt": "2026-11-12"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/events/443/": {
-    "pageHash": "7926e6200978a60f77478118d2825c75356ed050fb9bac4e63712d3597a12666",
+    "pageHash": "ee65e79fa8203e2db89920b03b65346352f85df5dec6db50a1dc56c4e34118d7",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -33,12 +33,12 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "尚、第２回目の販売は、2026年12月1日（火）の13：00から販売を開始します。",
-      "summary": "No change: the page says the second round of standard-car parking reservations opens December 1, 2026 at 13:00 JST, matching the current rule (the first round, which opened September 10, has sold out)."
+      "summary": "No change: the page confirms the second round of light-up parking sales opens December 1, 2026 at 13:00 JST, matching the current rule; the first round, which opened September 10, has sold out."
     },
-    "answeredAt": "2026-12-02"
+    "answeredAt": "2026-12-03"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/": {
-    "pageHash": "69457df39a4f92bea493e45be7cf08b3fe357d3b1854822f9414042c68790e4e",
+    "pageHash": "2593eabbf715e4b20248b850694ed125e23dfd10c7b15b1baeda147a9622c971",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -52,9 +52,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "ライトアップイベント 普通車駐車場予約（第2回目 12/1～）は、完売しました。",
-      "summary": "The page only says the second round of regular-car parking reservations, from 12/1, has sold out; this matches the current December 1 opening, and no new release rule or time is stated."
+      "summary": "No change: the page only notes that the second round of light-up car parking reservations (from 12/1) has sold out, which matches the current December 1 opening date, and it gives no new release time or rule."
     },
-    "answeredAt": "2026-12-02"
+    "answeredAt": "2026-12-03"
   },
   "kirby-cafe:https://kirbycafe.jp/cafe/": {
     "pageHash": "bae501c8076b0a32f122f7017a03135f3f5a1b9fcd4679cda5655b271175baa9",
