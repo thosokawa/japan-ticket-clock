@@ -1,6 +1,6 @@
 {
   "shibuya-sky:https://www.shibuya-scramble-square.com/sky/": {
-    "pageHash": "da4ca9bb494815e441e930d8ba027091dc65b831a7c3dca2c822804cca044cef",
+    "pageHash": "56eddf5748e8d812817151970da32c615b155fbbd816f3678ccd22512ba3d229",
     "ruleHash": "d8e97a010aaac4a6b46a0e3da9ee8bd26227894f82bd45db546605e98a10d679",
     "extraction": {
       "ruleChanged": false,
@@ -14,12 +14,12 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "",
-      "summary": "The page does not state when tickets go on sale; it only mentions an upcoming change to purchase and entry methods from November 19, 2026, without giving details, so the current rule cannot be confirmed or updated from this page."
+      "summary": "The page shows hours, news, events and a sold-out notice for today but does not state when tickets go on sale, so no change to the current 14-days-before rule can be confirmed."
     },
-    "answeredAt": "2026-11-12"
+    "answeredAt": "2026-12-04"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/events/443/": {
-    "pageHash": "ee65e79fa8203e2db89920b03b65346352f85df5dec6db50a1dc56c4e34118d7",
+    "pageHash": "351c06907f504bee009449fa29a5fb5ee610c0c3d9a7d5fb495579faf63d29c0",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -33,12 +33,12 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "尚、第２回目の販売は、2026年12月1日（火）の13：00から販売を開始します。",
-      "summary": "No change: the page confirms the second round of light-up parking sales opens December 1, 2026 at 13:00 JST, matching the current rule; the first round, which opened September 10, has sold out."
+      "summary": "No change: the page confirms the second round of light-up parking reservations opens on December 1, 2026 at 13:00 JST, matching the current rule (the first round, which opened September 10, has sold out)."
     },
-    "answeredAt": "2026-12-03"
+    "answeredAt": "2026-12-04"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/": {
-    "pageHash": "2593eabbf715e4b20248b850694ed125e23dfd10c7b15b1baeda147a9622c971",
+    "pageHash": "1af3c4b4a1a3e6428764b24fe8e25d9fb9b0d9af938714ac381c8b3c24681770",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -52,9 +52,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "ライトアップイベント 普通車駐車場予約（第2回目 12/1～）は、完売しました。",
-      "summary": "No change: the page only notes that the second round of light-up car parking reservations (from 12/1) has sold out, which matches the current December 1 opening date, and it gives no new release time or rule."
+      "summary": "No change: the page only says the second round of light-up parking reservations, from December 1, has sold out, which matches the current December 1 opening, and it gives no new release rule or time."
     },
-    "answeredAt": "2026-12-03"
+    "answeredAt": "2026-12-04"
   },
   "kirby-cafe:https://kirbycafe.jp/cafe/": {
     "pageHash": "bae501c8076b0a32f122f7017a03135f3f5a1b9fcd4679cda5655b271175baa9",
