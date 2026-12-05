@@ -1,6 +1,6 @@
 {
   "shibuya-sky:https://www.shibuya-scramble-square.com/sky/": {
-    "pageHash": "56eddf5748e8d812817151970da32c615b155fbbd816f3678ccd22512ba3d229",
+    "pageHash": "8fa760d21b0804bae3d43ad58346e222d42a3f7f802dd9afb527db511e8698f0",
     "ruleHash": "d8e97a010aaac4a6b46a0e3da9ee8bd26227894f82bd45db546605e98a10d679",
     "extraction": {
       "ruleChanged": false,
@@ -14,9 +14,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "",
-      "summary": "The page shows hours, news, events and a sold-out notice for today but does not state when tickets go on sale, so no change to the current 14-days-before rule can be confirmed."
+      "summary": "The page lists hours, events and news but does not state when tickets go on sale, so there is no evidence of a change to the current 14-days-before-at-00:00 rule."
     },
-    "answeredAt": "2026-12-04"
+    "answeredAt": "2026-12-05"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/events/443/": {
     "pageHash": "351c06907f504bee009449fa29a5fb5ee610c0c3d9a7d5fb495579faf63d29c0",
