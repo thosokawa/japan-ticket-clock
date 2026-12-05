@@ -24,26 +24,30 @@ Reservation available from
 10 am (JST) one month before the boarding date until 11:50 pm (JST) on the two days before the boarding date
 *You must receive tickets by 9 pm (JST) on the day before the boarding date
 3
-Ticket Purchase
-(without a rail pass) (Reserved and non-reserved seats)
+One-way Paper Ticket Purchase
+(Without using a rail pass / Example: Sapporo → Hakodate)
 Purchase available from
 10 am (JST) one month before the boarding date until 6 minutes before departure time
-*E-tickets are available for purchase until the train's scheduled departure time.
-*A basic fare ticket is required to take any trains.
-(IC cards can also be used as a basic fare ticket if it’s inside the IC card usable area.)
-If you don’t have one, please purchase one when selecting a train you will take.
+Please also purchase a basic fare ticket when selecting your train.
+4
+Reserved Seat E-ticket / Limited Express E-ticket Purchase
+(Available only for Airport trains, Ltd. Exp. Kamui, and Ltd. Exp. Lilac)
+If you have an IC card such as Suica or Kitaca, simply purchase a Reserved Seat E-ticket or Limited Express E-ticket. No paper ticket pickup is required.
+On the day of travel, just tap your IC card or Mobile Suica at the automatic ticket gate and proceed directly to your reserved seat.
+Purchase available from
+10 am (JST) one month before the boarding date until the departure time on the day of travel (the time shown in the timetable)
 Trains that you can reserve
 (only for JR Hokkaido area)
 Hokkaido Shinkansen
 Limited express trains (Hokuto, Suzuran, Ozora, Tokachi, Lilac, Kamui, Okhotsk, Soya, Sarobetsu)
-★There are e-tickets for reserved seats on the Special Rapid Airport, Rapid Airport, and Semi-Rapid Airport trains.
-(A basic fare ticket or IC card is required separately)
+Reserved seats (Car No. 4 only) on Special Rapid Airport, Rapid Airport, and Semi-Rapid Airport trains
 *You cannot reserve seats for temporary trains, sightseeing trains and local trains.
 e.g.) AKAIHOSHI, AOIHOSHI, SL Fuyu-no-Shitsugen Train, Ryuhyo Monogatari Train etc.
 How and where to
 receive tickets
 Please receive the tickets you purchased and reserved before boarding.
 Stations may be crowded. Please give yourself extra time to receive tickets.
+*No paper ticket pickup is required for Reserved Seat E-tickets and Limited Express E-tickets.
 Click here for where to receive tickets in Hokkaido
 Click here for how to receive tickets at reserved seat ticket vending machines
 Rail Passes can also be collected from ticket vending machines with a passport reader at Sapporo Station and New Chitose Airport Station!

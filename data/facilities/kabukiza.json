@@ -24,30 +24,9 @@
     "https://www.kabukiweb.net/about/ticket/"
   ],
   "rule": {
-    "type": "fixed_dates",
-    "sales": [
-      {
-        "event": "November 2026 program",
-        "opensAt": "2026-10-14",
-        "time": "10:00",
-        "coversFrom": "2026-11-01",
-        "coversTo": "2026-11-25"
-      },
-      {
-        "event": "December 2026 program",
-        "opensAt": "2026-11-14",
-        "time": "10:00",
-        "coversFrom": "2026-12-02",
-        "coversTo": "2026-12-25"
-      },
-      {
-        "event": "January 2027 program",
-        "opensAt": "2026-12-14",
-        "time": "10:00",
-        "coversFrom": "2027-01-02",
-        "coversTo": "2027-01-26"
-      }
-    ]
+    "type": "monthly",
+    "day": 14,
+    "monthsAhead": 1
   },
   "status": "official",
   "statusNote": "Sale dates are from Kabukiza's official program pages. The December page gives the date only; the 10:00 start comes from the official ticket page, which says online sales start at 10:00 on the first day. Single-act seat times are from the official program and news pages.",
@@ -95,6 +74,11 @@
   ],
   "sources": [
     {
+      "url": "https://www.kabuki-bito.jp/theaters/kabukiza/",
+      "quote": "1月14日（木）チケット発売予定",
+      "checkedAt": "2026-12-05"
+    },
+    {
       "url": "https://www.kabukiweb.net/theatres/kabukiza/",
       "quote": "January Program at the Kabukiza Theatre. Daily: Jan 02 (Sat) - Jan 26 (Tue), 2027. On sale: from Dec 14 (Mon), 2026 10:00 AM(JST)",
       "checkedAt": "2026-11-01"
@@ -102,11 +86,6 @@
     {
       "url": "https://www.kabukiweb.net/theatres/kabukiza/",
       "quote": "On sale: from Oct 14 (Wed), 2026 10:00 AM(JST)",
-      "checkedAt": "2026-10-17"
-    },
-    {
-      "url": "https://www.kabuki-bito.jp/theaters/kabukiza/",
-      "quote": "11月14日（土）チケット発売予定",
       "checkedAt": "2026-10-17"
     },
     {
@@ -130,5 +109,5 @@
       "checkedAt": "2026-10-17"
     }
   ],
-  "lastVerifiedAt": "2026-11-26T03:26:06.665Z"
+  "lastVerifiedAt": "2026-12-05T02:49:51.497Z"
 }
