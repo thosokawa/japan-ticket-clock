@@ -1,6 +1,6 @@
 {
   "shibuya-sky:https://www.shibuya-scramble-square.com/sky/": {
-    "pageHash": "8fa760d21b0804bae3d43ad58346e222d42a3f7f802dd9afb527db511e8698f0",
+    "pageHash": "b09ab73793e02fe8a6039704e2035563b130e10d85f26a23f081e443167a79da",
     "ruleHash": "d8e97a010aaac4a6b46a0e3da9ee8bd26227894f82bd45db546605e98a10d679",
     "extraction": {
       "ruleChanged": false,
@@ -14,12 +14,12 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "",
-      "summary": "The page lists hours, events and news but does not state when tickets go on sale, so there is no evidence of a change to the current 14-days-before-at-00:00 rule."
+      "summary": "The page shows hours, status, news and events but does not state when tickets go on sale, so no change was detected."
     },
-    "answeredAt": "2026-12-05"
+    "answeredAt": "2026-12-07"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/events/443/": {
-    "pageHash": "30e2a2ddeee338d6a2298ac0793439a44713d155a894039a7b6dc5c40f1ca560",
+    "pageHash": "39f73ee21612971ff747c4dd6d2366976cb129454b94c3f33ed2b6b169bb98cc",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -33,9 +33,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "尚、第２回目の販売は、2026年12月1日（火）の13：00から販売を開始します。",
-      "summary": "No change: the page confirms the second round of parking reservations opens on December 1, 2026 at 13:00 JST, matching the current rule; it also notes the first round, which went on sale September 10, has sold out."
+      "summary": "No change: the first sale round (from September 10) has sold out, and the page confirms the second round opens December 1, 2026 at 13:00 JST, matching the current rule."
     },
-    "answeredAt": "2026-12-06"
+    "answeredAt": "2026-12-07"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/": {
     "pageHash": "ecdb24b90c49aa2b2e3271a4777637caa37e8296021ba5f70e498be3fe872df0",
