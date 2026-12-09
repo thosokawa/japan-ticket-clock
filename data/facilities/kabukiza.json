@@ -46,11 +46,18 @@
         "time": "10:00",
         "coversFrom": "2027-01-02",
         "coversTo": "2027-01-26"
+      },
+      {
+        "event": "February 2027 program",
+        "opensAt": "2027-01-14",
+        "time": "10:00",
+        "coversFrom": "2027-02-02",
+        "coversTo": "2027-02-26"
       }
     ]
   },
   "status": "official",
-  "statusNote": "Sale dates are from Kabukiza's official program pages. The December page gives the date only; the 10:00 start comes from the official ticket page, which says online sales start at 10:00 on the first day. Single-act seat times are from the official program and news pages.",
+  "statusNote": "Sale dates are from Kabukiza's official program pages. The December and February pages give the date only; the 10:00 start comes from the official ticket page, which says online sales start at 10:00 on the first day. Single-act seat times are from the official program and news pages.",
   "popularity": 13,
   "popularityNote": "Not in our keyword data. Estimate: kabuki is a classic Tokyo experience for visitors, but searched less than the theme parks and the Shinkansen.",
   "difficulty": "days",
@@ -94,6 +101,11 @@
     }
   ],
   "sources": [
+    {
+      "url": "https://www.kabuki-bito.jp/theaters/kabukiza/",
+      "quote": "猿若祭二月大歌舞伎 2027年2月2日（火）～26日（金） 1月14日（木）チケット発売予定",
+      "checkedAt": "2026-12-09"
+    },
     {
       "url": "https://www.kabukiweb.net/theatres/kabukiza/",
       "quote": "January Program at the Kabukiza Theatre. Daily: Jan 02 (Sat) - Jan 26 (Tue), 2027. On sale: from Dec 14 (Mon), 2026 10:00 AM(JST)",
