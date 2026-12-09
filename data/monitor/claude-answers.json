@@ -1,6 +1,6 @@
 {
   "shibuya-sky:https://www.shibuya-scramble-square.com/sky/": {
-    "pageHash": "b09ab73793e02fe8a6039704e2035563b130e10d85f26a23f081e443167a79da",
+    "pageHash": "f585679c7dd4e4b7d942f6492332cfa81d0dc30bb60f9d3ea467ee40fb62b77e",
     "ruleHash": "d8e97a010aaac4a6b46a0e3da9ee8bd26227894f82bd45db546605e98a10d679",
     "extraction": {
       "ruleChanged": false,
@@ -14,9 +14,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "",
-      "summary": "The page shows hours, status, news and events but does not state when tickets go on sale, so no change was detected."
+      "summary": "The page does not state when tickets go on sale, so no change to the current 14-days-before rule can be confirmed."
     },
-    "answeredAt": "2026-12-07"
+    "answeredAt": "2026-12-09"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/events/443/": {
     "pageHash": "39f73ee21612971ff747c4dd6d2366976cb129454b94c3f33ed2b6b169bb98cc",
@@ -57,7 +57,7 @@
     "answeredAt": "2026-12-06"
   },
   "kirby-cafe:https://kirbycafe.jp/cafe/": {
-    "pageHash": "bae501c8076b0a32f122f7017a03135f3f5a1b9fcd4679cda5655b271175baa9",
+    "pageHash": "04a2ad883d917c991bb905a7628da555d42e277d2c9fcb672d9204f51f33e2b2",
     "ruleHash": "145d7ab043c8cbe98c7fa4b3f12429e43dff7d8d8c351db86f35c2720429619c",
     "extraction": {
       "ruleChanged": false,
@@ -71,28 +71,28 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "よりよいサービスのご提供とセキュリティ強化のため、2026年8月予約分（2026年7月10日予約受付開始）より、予約方法を変更させていただきます。",
-      "summary": "No change: August 2026 bookings open on July 10, which matches the current rule of the 10th of the prior month; the page states no opening time, and the only change is that an account is now required."
+      "summary": "No change: the page shows reservations for a month opening on the 10th of the previous month (August bookings open July 10), which matches the current rule; the page gives no opening time."
     },
-    "answeredAt": "2026-11-14"
+    "answeredAt": "2026-12-09"
   },
   "toyosu-tuna-auction:https://toyosu.jcdlotterysite.jp/index_en": {
-    "pageHash": "0414d09212f3c4378398033cbb0e7540d08819c761fc887c107b86daf48b19b0",
+    "pageHash": "8b95cef4ad970e1f8a6a7aa6d682c85b3e7800605bfbb8feb5e22b176dc24250",
     "ruleHash": "3c4d22bd48a718e76b6c558c93e2524d036801525db31b0f1aad06ecc530d347",
     "extraction": {
-      "ruleChanged": true,
-      "ruleType": "lottery",
-      "day": 2,
-      "time": "15:00",
-      "monthsAhead": 1,
+      "ruleChanged": false,
+      "ruleType": "unknown",
+      "day": null,
+      "time": null,
+      "monthsAhead": null,
       "windowStartDay": null,
       "days": null,
-      "resultsDay": 17,
+      "resultsDay": null,
       "paymentDay": null,
       "checkFromDaysBefore": null,
-      "evidenceQuote": "2026/12/02(Wed)15:00 ～ 2026/12/08(Tue)23:59",
-      "summary": "The page lists a lottery entry period of 2 Dec 2026 15:00 to 8 Dec 2026 23:59 JST, with winners announced 17 Dec 2026 18:00; this replaces the estimated 1 Dec 2026 opening, though the page does not say which tour month it covers (likely January 2027)."
+      "evidenceQuote": "",
+      "summary": "The page only says that applications for the January tours have closed (posted 2026.12.09) and lists no entry-period dates or times, so no new release rule is stated."
     },
-    "answeredAt": "2026-12-02"
+    "answeredAt": "2026-12-09"
   },
   "nintendo-museum:https://museum.nintendo.com/en/guide/visit-flow/": {
     "pageHash": "0c1d74576eb15cf9f5aacd315a7bcc953a67e6941304bb3b30319fe94c1d4441",
