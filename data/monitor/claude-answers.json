@@ -1,6 +1,6 @@
 {
   "shibuya-sky:https://www.shibuya-scramble-square.com/sky/": {
-    "pageHash": "f585679c7dd4e4b7d942f6492332cfa81d0dc30bb60f9d3ea467ee40fb62b77e",
+    "pageHash": "eacaf6ec1b67594ae317b84ff032f2ae1902c53168432674816d6bcb929da86d",
     "ruleHash": "d8e97a010aaac4a6b46a0e3da9ee8bd26227894f82bd45db546605e98a10d679",
     "extraction": {
       "ruleChanged": false,
@@ -14,9 +14,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "",
-      "summary": "The page does not state when tickets go on sale, so no change to the current 14-days-before rule can be confirmed."
+      "summary": "The page does not state when tickets go on sale, so there is no evidence of a change to the current 14-days-before-at-00:00 rule."
     },
-    "answeredAt": "2026-12-09"
+    "answeredAt": "2026-12-10"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/events/443/": {
     "pageHash": "39f73ee21612971ff747c4dd6d2366976cb129454b94c3f33ed2b6b169bb98cc",
@@ -115,26 +115,26 @@
   },
   "kabukiza:https://www.kabuki-bito.jp/theaters/kabukiza/": {
     "pageHash": "1497e6fe3343345847a156695f38d788a10eb8a4cb935c6b5177056c77c9a339",
-    "ruleHash": "5ce02f0fe359fd733be878e35ab730bd9cb7d4b3d1c44b1beedf44d07479184b",
+    "ruleHash": "47e2018630eea6d45bd090766d6b6106f68b69903967e4a6a86cf6ef1df1f748",
     "extraction": {
-      "ruleChanged": true,
-      "ruleType": "monthly",
-      "day": 14,
+      "ruleChanged": false,
+      "ruleType": "unknown",
+      "day": null,
       "time": null,
-      "monthsAhead": 1,
+      "monthsAhead": null,
       "windowStartDay": null,
       "days": null,
       "resultsDay": null,
       "paymentDay": null,
       "checkFromDaysBefore": null,
-      "evidenceQuote": "1月14日（木）チケット発売予定",
-      "summary": "The page adds a sale date not in the current rule: the February 2027 program (Feb 2–26, 2027) goes on sale January 14, 2027, with no time given; the existing December and January entries still match."
+      "evidenceQuote": "12月14日（月）チケット発売予定",
+      "summary": "No change: the page's sale dates (Dec 14 for the January 2027 program, Jan 14 for the February 2027 program) and performance periods match the current rule, the December 2026 program is listed as on sale, and the page gives no sale times."
     },
-    "answeredAt": "2026-12-02"
+    "answeredAt": "2026-12-10"
   },
   "kabukiza:https://www.kabukiweb.net/theatres/kabukiza/": {
-    "pageHash": "cda52541ba58533c619350437c95e21f1e20917ebd089b3ec35a0430cdc23d01",
-    "ruleHash": "5ce02f0fe359fd733be878e35ab730bd9cb7d4b3d1c44b1beedf44d07479184b",
+    "pageHash": "f11f2bd36173241ed196f3c234749c4d4a0683ebaf9b077e331a337b20fe40dc",
+    "ruleHash": "47e2018630eea6d45bd090766d6b6106f68b69903967e4a6a86cf6ef1df1f748",
     "extraction": {
       "ruleChanged": false,
       "ruleType": "unknown",
@@ -146,10 +146,10 @@
       "resultsDay": null,
       "paymentDay": null,
       "checkFromDaysBefore": null,
-      "evidenceQuote": "On sale: from Dec 14 (Mon), 2026 10:00 AM(JST) 2026:12:14:10:00:00",
-      "summary": "No change: the page's sale dates for December 2026 (Nov 14, 10:00 JST) and January 2027 (Dec 14, 10:00 JST) match the current rule, and no sale dates are listed yet for February 2027 or later programs."
+      "evidenceQuote": "On sale: from Dec 14 (Mon), 2026 10:00 AM(JST)",
+      "summary": "No change: the page's on-sale dates for December 2026 (Nov 14, 10:00 JST) and January 2027 (Dec 14, 10:00 JST) match the current rule, and no on-sale date is listed yet for February 2027 or later programs."
     },
-    "answeredAt": "2026-12-02"
+    "answeredAt": "2026-12-10"
   },
   "ghibli-park:https://ghibli-park.jp/en/ticket/": {
     "pageHash": "5865fa303cbd4db9f06a0d5701883a46cccd5caf7d3be80032f3e650eb5d655e",
