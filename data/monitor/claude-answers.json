@@ -264,5 +264,81 @@
       "summary": "The page shows only a calendar and links to the application guidelines; it does not state when reservations open, so no change was detected."
     },
     "answeredAt": "2026-12-01"
+  },
+  "aoi-matsuri-seats:https://kyoto.travel/en/travel-inspiration/the-aoi-matsuri-festival-procession-sales-information-parade-viewing-seats/": {
+    "pageHash": "3e68be99515b046442455743ad1409843f2c9b57b8649e15afc1af43ecdae8e4",
+    "ruleHash": "43525786e490c2832dff16feceecbc19cfc305ae78ac09106b9a141e9872ea93",
+    "extraction": {
+      "ruleChanged": false,
+      "ruleType": "unknown",
+      "day": null,
+      "time": "10:00",
+      "monthsAhead": null,
+      "windowStartDay": null,
+      "days": null,
+      "resultsDay": null,
+      "paymentDay": null,
+      "checkFromDaysBefore": null,
+      "evidenceQuote": "General sales period: From April 1 (Wed), 10 AM (JST), 2026",
+      "summary": "The page confirms the 2026 paid seats go on sale April 1, 2026 at 10:00 JST via Ticket Pia, matching the current rule, so nothing has changed."
+    },
+    "answeredAt": "2026-12-12"
+  },
+  "gion-matsuri-seats:https://kyoto.travel/en/travel-inspiration/gion-matsuri-seats/": {
+    "pageHash": "df6383f811ed5140d08ea59728a9a7c201a6b202e40e1c2e83422218903e65e6",
+    "ruleHash": "6d5c73a81e06a12050b4cb7a958051d156bfc3cd8461fd3afb646db525887144",
+    "extraction": {
+      "ruleChanged": false,
+      "ruleType": "unknown",
+      "day": null,
+      "time": "10:00",
+      "monthsAhead": null,
+      "windowStartDay": null,
+      "days": null,
+      "resultsDay": null,
+      "paymentDay": null,
+      "checkFromDaysBefore": null,
+      "evidenceQuote": "General sales period: From June 1 (Wed), 10 AM (JST), 2026",
+      "summary": "No change: the page still says sales for both the July 17 and July 24 2026 processions open on June 1, 2026 at 10:00 JST, which matches the current rule (the page labels June 1 as a Wednesday, but in 2026 it is a Monday)."
+    },
+    "answeredAt": "2026-12-12"
+  },
+  "gion-matsuri-seats:https://kyoto.travel/en/news/gion-festival-seats/": {
+    "pageHash": "3d30bbc9aaa439776627e20abe3945036376939740bd5bc3a7498410da24a6d0",
+    "ruleHash": "6d5c73a81e06a12050b4cb7a958051d156bfc3cd8461fd3afb646db525887144",
+    "extraction": {
+      "ruleChanged": false,
+      "ruleType": "unknown",
+      "day": null,
+      "time": "10:00",
+      "monthsAhead": null,
+      "windowStartDay": null,
+      "days": null,
+      "resultsDay": null,
+      "paymentDay": null,
+      "checkFromDaysBefore": null,
+      "evidenceQuote": "Its paid viewing seat tickets have went on sale at 10:00 AM JST, June 1 (Mon), 2026",
+      "summary": "The page confirms that 2026 paid seats for the July 17 and 24 processions went on sale at 10:00 JST on June 1, 2026, matching the current rule, so nothing has changed."
+    },
+    "answeredAt": "2026-12-12"
+  },
+  "jidai-matsuri-seats:https://kyoto.travel/en/travel-inspiration/jidai-matsuri-seats/": {
+    "pageHash": "170e8f7b066737351b3f68eacdbb118cfe36eec5d5e83e89a6eb7513e1b15f97",
+    "ruleHash": "c494fae54156ca591e618c296b29db4b319f22ff1eb7495d13dc570c009c38fa",
+    "extraction": {
+      "ruleChanged": false,
+      "ruleType": "unknown",
+      "day": null,
+      "time": "10:00",
+      "monthsAhead": null,
+      "windowStartDay": null,
+      "days": null,
+      "resultsDay": null,
+      "paymentDay": null,
+      "checkFromDaysBefore": null,
+      "evidenceQuote": "General sales period: From September 8 (Tue), 10 AM (JST), 2026",
+      "summary": "The page confirms 2026 sales opened September 8, 2026 at 10:00 JST, matching the current rule; no change is needed, though several seat types are now sold out."
+    },
+    "answeredAt": "2026-12-12"
   }
 }
