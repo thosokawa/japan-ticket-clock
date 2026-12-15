@@ -114,7 +114,7 @@
     "answeredAt": "2026-11-12"
   },
   "kabukiza:https://www.kabuki-bito.jp/theaters/kabukiza/": {
-    "pageHash": "1497e6fe3343345847a156695f38d788a10eb8a4cb935c6b5177056c77c9a339",
+    "pageHash": "1b01175ac83d262d88e4410ae7969a68e898615d950066a07f57b8079c73710b",
     "ruleHash": "47e2018630eea6d45bd090766d6b6106f68b69903967e4a6a86cf6ef1df1f748",
     "extraction": {
       "ruleChanged": false,
@@ -127,10 +127,10 @@
       "resultsDay": null,
       "paymentDay": null,
       "checkFromDaysBefore": null,
-      "evidenceQuote": "12月14日（月）チケット発売予定",
-      "summary": "No change: the page's sale dates (Dec 14 for the January 2027 program, Jan 14 for the February 2027 program) and performance periods match the current rule, the December 2026 program is listed as on sale, and the page gives no sale times."
+      "evidenceQuote": "1月14日（木）チケット発売予定",
+      "summary": "No change: the page lists the February 2027 program going on sale on January 14, matching the current rule, and shows the December and January programs already on sale, without stating a general release rule or any new dates."
     },
-    "answeredAt": "2026-12-10"
+    "answeredAt": "2026-12-15"
   },
   "kabukiza:https://www.kabukiweb.net/theatres/kabukiza/": {
     "pageHash": "f11f2bd36173241ed196f3c234749c4d4a0683ebaf9b077e331a337b20fe40dc",
@@ -340,5 +340,62 @@
       "summary": "The page confirms 2026 sales opened September 8, 2026 at 10:00 JST, matching the current rule; no change is needed, though several seat types are now sold out."
     },
     "answeredAt": "2026-12-12"
+  },
+  "shinkansen:https://global.jr-central.co.jp/en/nozomi/": {
+    "pageHash": "ea381cd00324255c6875f4573b73b997360d8b5170fbf9dc59d2a0bb552eeb12",
+    "ruleHash": "4b3de8606de04c0c2ee86a4e45d09d945e1ab426a5e8902ef6e668f61bee00e9",
+    "extraction": {
+      "ruleChanged": false,
+      "ruleType": "unknown",
+      "day": null,
+      "time": null,
+      "monthsAhead": null,
+      "windowStartDay": null,
+      "days": null,
+      "resultsDay": null,
+      "paymentDay": null,
+      "checkFromDaysBefore": null,
+      "evidenceQuote": "",
+      "summary": "The page returned an Access Denied error and states no release rule, so no change can be determined."
+    },
+    "answeredAt": "2026-12-15"
+  },
+  "shinkansen:https://www.westjr.co.jp/global/en/ticket/overview/": {
+    "pageHash": "7107448afe5f79e89644210022a4ba55b847fbf8f8a9c06e63259b0ad497b0b0",
+    "ruleHash": "4b3de8606de04c0c2ee86a4e45d09d945e1ab426a5e8902ef6e668f61bee00e9",
+    "extraction": {
+      "ruleChanged": false,
+      "ruleType": "unknown",
+      "day": null,
+      "time": null,
+      "monthsAhead": null,
+      "windowStartDay": null,
+      "days": null,
+      "resultsDay": null,
+      "paymentDay": null,
+      "checkFromDaysBefore": null,
+      "evidenceQuote": "",
+      "summary": "The page returned an Access Denied error and states no release rule, so no change can be determined."
+    },
+    "answeredAt": "2026-12-15"
+  },
+  "sunrise-izumo-seto:https://www.westjr.co.jp/global/en/ticket/overview/": {
+    "pageHash": "ac23a015f8479b1f7d30ca4a5177975beb4c2717ae4799e2621685c289e5b370",
+    "ruleHash": "4b3de8606de04c0c2ee86a4e45d09d945e1ab426a5e8902ef6e668f61bee00e9",
+    "extraction": {
+      "ruleChanged": false,
+      "ruleType": "unknown",
+      "day": null,
+      "time": null,
+      "monthsAhead": null,
+      "windowStartDay": null,
+      "days": null,
+      "resultsDay": null,
+      "paymentDay": null,
+      "checkFromDaysBefore": null,
+      "evidenceQuote": "",
+      "summary": "The page returned an Access Denied error and states no release rule, so no change can be determined."
+    },
+    "answeredAt": "2026-12-15"
   }
 }
