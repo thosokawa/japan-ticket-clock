@@ -19,7 +19,7 @@
     "answeredAt": "2026-12-10"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/events/443/": {
-    "pageHash": "9dd84543e3d6a495c2238bdee9d6485d74a8fe0ed90454107dbfbc00314aea43",
+    "pageHash": "871be37fb62c2fa252938515b4a59787dc7557c5aff602ed5d6940a6a99307af",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -33,12 +33,12 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "尚、第２回目の販売は、2026年12月1日（火）の13：00から販売を開始します。",
-      "summary": "No change: the page confirms the second sale of light-up parking reservations opens December 1, 2026 at 13:00 JST, matching the current rule; the first sale from September 10 has sold out."
+      "summary": "No change: the page confirms the second round of parking reservations opens on December 1, 2026 at 13:00 JST, matching the current rule, and notes that the first round (from September 10) has sold out."
     },
-    "answeredAt": "2026-12-14"
+    "answeredAt": "2026-12-16"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/": {
-    "pageHash": "d41e33a6d1bec94427ac4276a2858e3e9415c2a6cdac86b3ef89fba083abd27d",
+    "pageHash": "2d37daff2aa2182b637381795c8c476eb01ec0680c62017aa90509c9d7c3424b",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -52,9 +52,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "ライトアップイベント 普通車駐車場予約（第2回目 12/1～）は、完売しました。",
-      "summary": "No change: the page says the second round of light-up car parking reservations, which started December 1, has sold out, matching the current December 1 release; it gives no new release rule or time."
+      "summary": "No change: the page only says the second round of car parking reservations, opening December 1, has sold out, which matches the current December 1 rule; it gives no time and no new release rule, though the 'second round' wording implies an earlier first round that the page does not date."
     },
-    "answeredAt": "2026-12-14"
+    "answeredAt": "2026-12-16"
   },
   "kirby-cafe:https://kirbycafe.jp/cafe/": {
     "pageHash": "04a2ad883d917c991bb905a7628da555d42e277d2c9fcb672d9204f51f33e2b2",
@@ -342,60 +342,60 @@
     "answeredAt": "2026-12-12"
   },
   "shinkansen:https://global.jr-central.co.jp/en/nozomi/": {
-    "pageHash": "ea381cd00324255c6875f4573b73b997360d8b5170fbf9dc59d2a0bb552eeb12",
+    "pageHash": "bc58477312a6da1dac6ef8e7484de7ae2ac4267402de9fe3335f20d183842cc6",
     "ruleHash": "4b3de8606de04c0c2ee86a4e45d09d945e1ab426a5e8902ef6e668f61bee00e9",
     "extraction": {
       "ruleChanged": false,
-      "ruleType": "unknown",
+      "ruleType": "months_before",
       "day": null,
-      "time": null,
-      "monthsAhead": null,
+      "time": "10:00",
+      "monthsAhead": 1,
       "windowStartDay": null,
       "days": null,
       "resultsDay": null,
       "paymentDay": null,
       "checkFromDaysBefore": null,
-      "evidenceQuote": "",
-      "summary": "The page returned an Access Denied error and states no release rule, so no change can be determined."
+      "evidenceQuote": "Reserved seats go on sale from 10:00 AM one month before the departure date of your train (the same day of the previous month).",
+      "summary": "No change: the page still says reserved seats go on sale at 10:00 AM JST one month before departure; it also notes that some Shinkansen Online Reservation products can be booked from 5:30 AM one year ahead, with limited seats."
     },
-    "answeredAt": "2026-12-15"
+    "answeredAt": "2026-12-16"
   },
   "shinkansen:https://www.westjr.co.jp/global/en/ticket/overview/": {
-    "pageHash": "7107448afe5f79e89644210022a4ba55b847fbf8f8a9c06e63259b0ad497b0b0",
+    "pageHash": "25f4bf9c15f6b922d629cb0cdaee74c70885bfaf60b35f42171aba13b9ac7689",
     "ruleHash": "4b3de8606de04c0c2ee86a4e45d09d945e1ab426a5e8902ef6e668f61bee00e9",
     "extraction": {
       "ruleChanged": false,
-      "ruleType": "unknown",
+      "ruleType": "months_before",
       "day": null,
-      "time": null,
-      "monthsAhead": null,
+      "time": "10:00",
+      "monthsAhead": 1,
       "windowStartDay": null,
       "days": null,
       "resultsDay": null,
       "paymentDay": null,
       "checkFromDaysBefore": null,
-      "evidenceQuote": "",
-      "summary": "The page returned an Access Denied error and states no release rule, so no change can be determined."
+      "evidenceQuote": "Reservations for reserved seating are accepted up to one month before boarding (starting at 10:00 am (JST) on same day of preceding month)!",
+      "summary": "No change: reserved seats still open at 10:00 JST on the same day of the month before boarding."
     },
-    "answeredAt": "2026-12-15"
+    "answeredAt": "2026-12-16"
   },
   "sunrise-izumo-seto:https://www.westjr.co.jp/global/en/ticket/overview/": {
-    "pageHash": "ac23a015f8479b1f7d30ca4a5177975beb4c2717ae4799e2621685c289e5b370",
+    "pageHash": "25f4bf9c15f6b922d629cb0cdaee74c70885bfaf60b35f42171aba13b9ac7689",
     "ruleHash": "4b3de8606de04c0c2ee86a4e45d09d945e1ab426a5e8902ef6e668f61bee00e9",
     "extraction": {
       "ruleChanged": false,
-      "ruleType": "unknown",
+      "ruleType": "months_before",
       "day": null,
-      "time": null,
-      "monthsAhead": null,
+      "time": "10:00",
+      "monthsAhead": 1,
       "windowStartDay": null,
       "days": null,
       "resultsDay": null,
       "paymentDay": null,
       "checkFromDaysBefore": null,
-      "evidenceQuote": "",
-      "summary": "The page returned an Access Denied error and states no release rule, so no change can be determined."
+      "evidenceQuote": "Reservations for reserved seating are accepted up to one month before boarding (starting at 10:00 am (JST) on same day of preceding month)!",
+      "summary": "No change: reserved seats still open at 10:00 JST on the same day one month before boarding, matching the current rule."
     },
-    "answeredAt": "2026-12-15"
+    "answeredAt": "2026-12-16"
   }
 }
