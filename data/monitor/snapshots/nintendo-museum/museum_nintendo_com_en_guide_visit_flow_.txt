@@ -5,6 +5,7 @@ Pay the Cost of Ticket(s)
 Issue QR Code
 Entering Nintendo Museum
 Making a Reservation for the Craft & Play Workshop
+Entering the Restaurant-Reservation Drawing
 Three months
 prior to
 your visit
@@ -124,6 +125,15 @@ Craft Room
 Play Room
 Please Be Aware
 Each visitor may participate in a workshop just once. If reservations are fully booked, you may not be able to participate. Thank you for understanding.
+Optional
+Entering the
+Restaurant-Reservation
+Drawing
+To dine at Super Family Restaurant, you must enter the reservation drawing on-site.
+You can sign up at the restaurant entrance in front of the information counter on the first floor of Exhibition Building 1.
+*A smartphone is required to sign up.
+If you are selected, promptly come to the restaurant's entrance (in front of the information counter on the first floor of Exhibition Building 1) in time for your reservation.
+About Super Family Restaurant
 Please read before you enter the ticket drawing
 A free Nintendo Account is required to make a reservation.
 Tickets are sold via a randomly selected drawing.
@@ -137,6 +147,6 @@ Close
 Terms and Conditions / Privacy policy
 Nintendo Museum Terms and Conditions
 Nintendo Museum Privacy Policy
-Nintendo Acoount Agreement
+Nintendo Account Agreement
 Nintendo Account Privacy Policy
 Close

@@ -95,7 +95,7 @@
     "answeredAt": "2026-12-09"
   },
   "nintendo-museum:https://museum.nintendo.com/en/guide/visit-flow/": {
-    "pageHash": "0c1d74576eb15cf9f5aacd315a7bcc953a67e6941304bb3b30319fe94c1d4441",
+    "pageHash": "6e3215a645a0796ca850cb5bef2d6e1bb8e19cca45c870adf2305c15bb025ad9",
     "ruleHash": "71895b7e08c35accd41132ff4bad57bb472ec3dccd0e4e93c03fed0f6e4b4fc9",
     "extraction": {
       "ruleChanged": false,
@@ -109,9 +109,9 @@
       "paymentDay": 7,
       "checkFromDaysBefore": null,
       "evidenceQuote": "Entries will be accepted beginning three months prior to your visit.",
-      "summary": "No change: the page still describes a lottery opening three months before the visit, with results on the 1st of the following month and payment due by 23:59 on the 7th."
+      "summary": "No change: the page still describes a ticket lottery opening three months before the visit, with results on the 1st of the following month and payment due by the 7th."
     },
-    "answeredAt": "2026-11-12"
+    "answeredAt": "2026-12-17"
   },
   "kabukiza:https://www.kabuki-bito.jp/theaters/kabukiza/": {
     "pageHash": "1b01175ac83d262d88e4410ae7969a68e898615d950066a07f57b8079c73710b",
