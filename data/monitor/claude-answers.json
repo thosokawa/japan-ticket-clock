@@ -76,7 +76,7 @@
     "answeredAt": "2026-12-09"
   },
   "toyosu-tuna-auction:https://toyosu.jcdlotterysite.jp/index_en": {
-    "pageHash": "8b95cef4ad970e1f8a6a7aa6d682c85b3e7800605bfbb8feb5e22b176dc24250",
+    "pageHash": "594ad4e94a85aa9f9460fad39b7482c703c80e6ce66fb0fdde860b8fdaea320f",
     "ruleHash": "3c4d22bd48a718e76b6c558c93e2524d036801525db31b0f1aad06ecc530d347",
     "extraction": {
       "ruleChanged": false,
@@ -90,9 +90,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "",
-      "summary": "The page only says that applications for the January tours have closed (posted 2026.12.09) and lists no entry-period dates or times, so no new release rule is stated."
+      "summary": "The page shows the entry period and results headings without dates or times, and only notes that results are available for a December 17 tour, so it states no release rule and nothing has changed."
     },
-    "answeredAt": "2026-12-09"
+    "answeredAt": "2026-12-18"
   },
   "nintendo-museum:https://museum.nintendo.com/en/guide/visit-flow/": {
     "pageHash": "6e3215a645a0796ca850cb5bef2d6e1bb8e19cca45c870adf2305c15bb025ad9",
