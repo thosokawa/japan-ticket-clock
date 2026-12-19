@@ -171,23 +171,23 @@
     "answeredAt": "2026-11-20"
   },
   "imperial-palace-tour:https://sankan.kunaicho.go.jp/": {
-    "pageHash": "ae107c7ca9d608c801884b10b390bc1ad5730b08c1e1f6446c720492fa9e43d1",
+    "pageHash": "11f208951e83cebfcd706425bfcbc8450be1c6b76458ce779b76a775a577cc27",
     "ruleHash": "17e5a3ff4738f18e92a96ff14f2f99121e2d8d82fd79146ac8658a8291c6c066",
     "extraction": {
       "ruleChanged": false,
-      "ruleType": "unknown",
-      "day": null,
-      "time": null,
-      "monthsAhead": null,
+      "ruleType": "monthly",
+      "day": 1,
+      "time": "05:00",
+      "monthsAhead": 1,
       "windowStartDay": null,
       "days": null,
       "resultsDay": null,
       "paymentDay": null,
       "checkFromDaysBefore": null,
-      "evidenceQuote": "",
-      "summary": "The page is a system maintenance notice with no release rule, so no change can be determined."
+      "evidenceQuote": "参観希望日の前月の1日の午前5時～ 希望日の4日前23時59分まで",
+      "summary": "No change: online applications still open at 05:00 JST on the 1st of the month before the visit, matching the current rule."
     },
-    "answeredAt": "2026-11-20"
+    "answeredAt": "2026-12-19"
   },
   "ghibli-museum:https://www.ghibli-museum.jp/en/tickets/": {
     "pageHash": "700a3b0e8a00b5b00aa59084ea18c0e833677c293f4c7b04047ef0aa230bd049",
