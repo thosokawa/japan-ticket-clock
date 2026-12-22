@@ -19,7 +19,7 @@
     "answeredAt": "2026-12-10"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/events/443/": {
-    "pageHash": "af2101268a45fc14c9bd946010b8f3d192ebf4baaaa09433bb8280e372c0a9f8",
+    "pageHash": "c8c27f8882e428ff9affc8371af2dce4ed86302af6932856762d6c245d94aa10",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -33,12 +33,12 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "尚、第２回目の販売は、2026年12月1日（火）の13：00から販売を開始します。",
-      "summary": "No change: the page confirms the second round of light-up parking sales opens on December 1, 2026 at 13:00 JST, which matches the current rule."
+      "summary": "No change: the page says the second parking sale opens December 1, 2026 at 13:00 JST, which matches the current rule (the first sale, which opened September 10, has sold out)."
     },
-    "answeredAt": "2026-12-21"
+    "answeredAt": "2026-12-22"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/": {
-    "pageHash": "36fadbda043775817dc5589ebb135e6bba614fda918c9786fd5b6e4288a0b125",
+    "pageHash": "1150a270154781c0e7f8300e881b5add5dbcacb4595a00def9cfd1b0b48e4f3b",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -52,9 +52,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "ライトアップイベント 普通車駐車場予約（第2回目 12/1～）は、完売しました。",
-      "summary": "The page only says the second-round car parking reservations (from 12/1) for the light-up event have sold out; it states no new release rule, so the current rule is unchanged."
+      "summary": "No change: the page says the second round of light-up parking reservations opened on 12/1 and has sold out, which matches the current 2026-12-01 opening; it gives no time or other new release details."
     },
-    "answeredAt": "2026-12-21"
+    "answeredAt": "2026-12-22"
   },
   "kirby-cafe:https://kirbycafe.jp/cafe/": {
     "pageHash": "04a2ad883d917c991bb905a7628da555d42e277d2c9fcb672d9204f51f33e2b2",
@@ -133,7 +133,7 @@
     "answeredAt": "2026-12-15"
   },
   "kabukiza:https://www.kabukiweb.net/theatres/kabukiza/": {
-    "pageHash": "f11f2bd36173241ed196f3c234749c4d4a0683ebaf9b077e331a337b20fe40dc",
+    "pageHash": "3a294c0bd1821de7acc72fa227e775fda3d460b7e79f102e5f9894bc4d2d1d36",
     "ruleHash": "47e2018630eea6d45bd090766d6b6106f68b69903967e4a6a86cf6ef1df1f748",
     "extraction": {
       "ruleChanged": false,
@@ -146,10 +146,10 @@
       "resultsDay": null,
       "paymentDay": null,
       "checkFromDaysBefore": null,
-      "evidenceQuote": "On sale: from Dec 14 (Mon), 2026 10:00 AM(JST)",
-      "summary": "No change: the page's on-sale dates for December 2026 (Nov 14, 10:00 JST) and January 2027 (Dec 14, 10:00 JST) match the current rule, and no on-sale date is listed yet for February 2027 or later programs."
+      "evidenceQuote": "On sale: from Jan 14 (Thu), 2027 10:00 AM(JST) 2027:01:14:10:00:00",
+      "summary": "No change: the page's sale dates for the December 2026, January 2027 and February 2027 programs match the current rule, November 2026 is no longer listed, and no sale dates are given yet for March 2027 or later."
     },
-    "answeredAt": "2026-12-10"
+    "answeredAt": "2026-12-22"
   },
   "ghibli-park:https://ghibli-park.jp/en/ticket/": {
     "pageHash": "5865fa303cbd4db9f06a0d5701883a46cccd5caf7d3be80032f3e650eb5d655e",
@@ -397,5 +397,24 @@
       "summary": "No change: reserved seats still open at 10:00 JST on the same day one month before boarding, matching the current rule."
     },
     "answeredAt": "2026-12-16"
+  },
+  "kabukiza:https://www.kabukiweb.net/about/ticket/": {
+    "pageHash": "527f2538545aa4997006977ac00bd8d7156c449ee340637736f5cc660ed04dd9",
+    "ruleHash": "47e2018630eea6d45bd090766d6b6106f68b69903967e4a6a86cf6ef1df1f748",
+    "extraction": {
+      "ruleChanged": false,
+      "ruleType": "unknown",
+      "day": null,
+      "time": null,
+      "monthsAhead": null,
+      "windowStartDay": null,
+      "days": null,
+      "resultsDay": null,
+      "paymentDay": null,
+      "checkFromDaysBefore": null,
+      "evidenceQuote": "",
+      "summary": "The page explains how to buy tickets (online, by phone, at the box office) and when sales close, but it gives no sale-opening dates or release rule, so nothing has changed."
+    },
+    "answeredAt": "2026-12-22"
   }
 }
