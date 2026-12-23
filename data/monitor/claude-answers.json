@@ -38,7 +38,7 @@
     "answeredAt": "2026-12-22"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/": {
-    "pageHash": "1150a270154781c0e7f8300e881b5add5dbcacb4595a00def9cfd1b0b48e4f3b",
+    "pageHash": "ab504a1375e21a9695be10b11d44d5831f8ea96c1517c302d75355fa433ee885",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -52,9 +52,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "ライトアップイベント 普通車駐車場予約（第2回目 12/1～）は、完売しました。",
-      "summary": "No change: the page says the second round of light-up parking reservations opened on 12/1 and has sold out, which matches the current 2026-12-01 opening; it gives no time or other new release details."
+      "summary": "The page says the second round of light-up parking reservations (from 12/1) has sold out, which matches the current December 1 rule; it gives no new release rule."
     },
-    "answeredAt": "2026-12-22"
+    "answeredAt": "2026-12-23"
   },
   "kirby-cafe:https://kirbycafe.jp/cafe/": {
     "pageHash": "04a2ad883d917c991bb905a7628da555d42e277d2c9fcb672d9204f51f33e2b2",
@@ -76,7 +76,7 @@
     "answeredAt": "2026-12-09"
   },
   "toyosu-tuna-auction:https://toyosu.jcdlotterysite.jp/index_en": {
-    "pageHash": "594ad4e94a85aa9f9460fad39b7482c703c80e6ce66fb0fdde860b8fdaea320f",
+    "pageHash": "1e3711c5bdb781fda47389e85fc610fa5d0d94d64cc79b649e20c3b5d15de122",
     "ruleHash": "3c4d22bd48a718e76b6c558c93e2524d036801525db31b0f1aad06ecc530d347",
     "extraction": {
       "ruleChanged": false,
@@ -90,9 +90,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "",
-      "summary": "The page shows the entry period and results headings without dates or times, and only notes that results are available for a December 17 tour, so it states no release rule and nothing has changed."
+      "summary": "The page shows announcements and blank entry-period fields but states no specific release dates or rule, so no change can be confirmed."
     },
-    "answeredAt": "2026-12-18"
+    "answeredAt": "2026-12-23"
   },
   "nintendo-museum:https://museum.nintendo.com/en/guide/visit-flow/": {
     "pageHash": "6e3215a645a0796ca850cb5bef2d6e1bb8e19cca45c870adf2305c15bb025ad9",
@@ -152,7 +152,7 @@
     "answeredAt": "2026-12-22"
   },
   "ghibli-park:https://ghibli-park.jp/en/ticket/": {
-    "pageHash": "5865fa303cbd4db9f06a0d5701883a46cccd5caf7d3be80032f3e650eb5d655e",
+    "pageHash": "07ddea20dcf052628b36f2fadfe9acdd74d68cd4b9635d36c51b5d332918f515",
     "ruleHash": "ca69cca705d633c53ee524bd9efe811060901fc3c7287330513b0ba221d82136",
     "extraction": {
       "ruleChanged": false,
@@ -166,9 +166,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "This pass goes on sale two months in advance, on the 10th at 2 p.m. (Japan time)",
-      "summary": "No change: overseas tickets still go on sale on the 10th at 2 p.m. JST, two months before the visit month (February 2027 tickets on sale December 10, 2026)."
+      "summary": "No change: the page still says tickets go on sale two months in advance, on the 10th at 2 p.m. Japan time (March 2027 tickets open January 10, 2027)."
     },
-    "answeredAt": "2026-11-20"
+    "answeredAt": "2026-12-23"
   },
   "imperial-palace-tour:https://sankan.kunaicho.go.jp/": {
     "pageHash": "11f208951e83cebfcd706425bfcbc8450be1c6b76458ce779b76a775a577cc27",
@@ -416,5 +416,24 @@
       "summary": "The page explains how to buy tickets (online, by phone, at the box office) and when sales close, but it gives no sale-opening dates or release rule, so nothing has changed."
     },
     "answeredAt": "2026-12-22"
+  },
+  "teamlab-planets:https://teamlabplanets.dmm.com/en": {
+    "pageHash": "a14e253d858ea1b2a581cc1eb0e38dcb91dbbcf63931b7bcaa520b8b67d6dbb2",
+    "ruleHash": "5f095a0a9781426e8c1934d46c882419a4d44ffae547a2a1d077055765b98573",
+    "extraction": {
+      "ruleChanged": false,
+      "ruleType": "unknown",
+      "day": null,
+      "time": null,
+      "monthsAhead": null,
+      "windowStartDay": null,
+      "days": null,
+      "resultsDay": null,
+      "paymentDay": null,
+      "checkFromDaysBefore": null,
+      "evidenceQuote": "",
+      "summary": "The page does not state when tickets go on sale, so there is no evidence of a change to the current rolling rule."
+    },
+    "answeredAt": "2026-12-23"
   }
 }
