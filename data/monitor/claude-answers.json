@@ -418,7 +418,7 @@
     "answeredAt": "2026-12-22"
   },
   "teamlab-planets:https://teamlabplanets.dmm.com/en": {
-    "pageHash": "a14e253d858ea1b2a581cc1eb0e38dcb91dbbcf63931b7bcaa520b8b67d6dbb2",
+    "pageHash": "093b1b52a38f47a1d33594f8ec619e4198d8d8f98903a7077349e0f767415af3",
     "ruleHash": "5f095a0a9781426e8c1934d46c882419a4d44ffae547a2a1d077055765b98573",
     "extraction": {
       "ruleChanged": false,
@@ -434,6 +434,6 @@
       "evidenceQuote": "",
       "summary": "The page does not state when tickets go on sale, so there is no evidence of a change to the current rolling rule."
     },
-    "answeredAt": "2026-12-23"
+    "answeredAt": "2026-12-24"
   }
 }
