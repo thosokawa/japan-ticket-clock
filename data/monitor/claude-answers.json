@@ -19,7 +19,7 @@
     "answeredAt": "2026-12-10"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/events/443/": {
-    "pageHash": "c8c27f8882e428ff9affc8371af2dce4ed86302af6932856762d6c245d94aa10",
+    "pageHash": "99e768c09785e58df02b4bff47deb55964a68fe8a365d9084bdcac391a550f87",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -33,9 +33,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "尚、第２回目の販売は、2026年12月1日（火）の13：00から販売を開始します。",
-      "summary": "No change: the page says the second parking sale opens December 1, 2026 at 13:00 JST, which matches the current rule (the first sale, which opened September 10, has sold out)."
+      "summary": "The page confirms that the second round of parking reservation sales opens on December 1, 2026 at 13:00 JST, which matches the current rule; the first round, which began September 10, has sold out."
     },
-    "answeredAt": "2026-12-22"
+    "answeredAt": "2026-12-25"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/": {
     "pageHash": "ab504a1375e21a9695be10b11d44d5831f8ea96c1517c302d75355fa433ee885",
