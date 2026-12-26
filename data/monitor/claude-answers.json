@@ -114,7 +114,7 @@
     "answeredAt": "2026-12-17"
   },
   "kabukiza:https://www.kabuki-bito.jp/theaters/kabukiza/": {
-    "pageHash": "1b01175ac83d262d88e4410ae7969a68e898615d950066a07f57b8079c73710b",
+    "pageHash": "5a53078b5a13796832eda6aacdfbd2ff179ff3868ea8c16ff19af20fb8420fc8",
     "ruleHash": "47e2018630eea6d45bd090766d6b6106f68b69903967e4a6a86cf6ef1df1f748",
     "extraction": {
       "ruleChanged": false,
@@ -128,12 +128,12 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "1月14日（木）チケット発売予定",
-      "summary": "No change: the page lists the February 2027 program going on sale on January 14, matching the current rule, and shows the December and January programs already on sale, without stating a general release rule or any new dates."
+      "summary": "No change: the page lists February 2027 tickets going on sale January 14 (no time given), matching the current rule, and January 2027 is already on sale."
     },
-    "answeredAt": "2026-12-15"
+    "answeredAt": "2026-12-26"
   },
   "kabukiza:https://www.kabukiweb.net/theatres/kabukiza/": {
-    "pageHash": "3a294c0bd1821de7acc72fa227e775fda3d460b7e79f102e5f9894bc4d2d1d36",
+    "pageHash": "26d5b7226487068eb2f89d0714a1992ed1bdcc936f4aa8a493f950477ed32b8d",
     "ruleHash": "47e2018630eea6d45bd090766d6b6106f68b69903967e4a6a86cf6ef1df1f748",
     "extraction": {
       "ruleChanged": false,
@@ -147,9 +147,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "On sale: from Jan 14 (Thu), 2027 10:00 AM(JST) 2027:01:14:10:00:00",
-      "summary": "No change: the page's sale dates for the December 2026, January 2027 and February 2027 programs match the current rule, November 2026 is no longer listed, and no sale dates are given yet for March 2027 or later."
+      "summary": "The page's on-sale dates for the January 2027 program (Dec 14, 2026, 10:00 JST) and February 2027 program (Jan 14, 2027, 10:00 JST) match the current fixed dates, and no on-sale dates are listed yet for March 2027 or later, so there is no change."
     },
-    "answeredAt": "2026-12-22"
+    "answeredAt": "2026-12-26"
   },
   "ghibli-park:https://ghibli-park.jp/en/ticket/": {
     "pageHash": "07ddea20dcf052628b36f2fadfe9acdd74d68cd4b9635d36c51b5d332918f515",
@@ -435,5 +435,24 @@
       "summary": "The page does not state when tickets go on sale, so there is no evidence of a change to the current rolling rule."
     },
     "answeredAt": "2026-12-24"
+  },
+  "chichu-art-museum:https://benesse-artsite.jp/en/faq/chichu_art_museumonline_tickets.html": {
+    "pageHash": "4c57f9e0a0ce8106a06c1c42fb2ac16bdb30485c53eb92ebbce0c993d53014fa",
+    "ruleHash": "87d61f36ca5f2355219dac166150d16779ed71d8a20c30d7d1544dc7b20cdab3",
+    "extraction": {
+      "ruleChanged": false,
+      "ruleType": "unknown",
+      "day": null,
+      "time": null,
+      "monthsAhead": null,
+      "windowStartDay": null,
+      "days": null,
+      "resultsDay": null,
+      "paymentDay": null,
+      "checkFromDaysBefore": null,
+      "evidenceQuote": "",
+      "summary": "The page is a maintenance notice saying online sales are suspended and new tickets must be bought at each facility counter; it states no release rule, so the current rule is left unchanged, though a reviewer may want to note the temporary suspension."
+    },
+    "answeredAt": "2026-12-26"
   }
 }
