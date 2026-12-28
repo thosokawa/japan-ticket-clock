@@ -19,7 +19,7 @@
     "answeredAt": "2026-12-10"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/events/443/": {
-    "pageHash": "c8c27f8882e428ff9affc8371af2dce4ed86302af6932856762d6c245d94aa10",
+    "pageHash": "b3cc1281b5d12d6159d868851a381a54dd066e8fa3abc075f2badb2e54a3b88c",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -33,12 +33,12 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "尚、第２回目の販売は、2026年12月1日（火）の13：00から販売を開始します。",
-      "summary": "No change: the page says the second round of light-up parking sales opens on December 1, 2026 at 13:00 JST, which matches the current rule (the first round, from September 10, has sold out)."
+      "summary": "No change: the page confirms the second round of parking sales opens December 1, 2026 at 13:00 JST, matching the current rule; the first round, which went on sale September 10, has sold out."
     },
-    "answeredAt": "2026-12-27"
+    "answeredAt": "2026-12-28"
   },
   "shirakawa-go-light-up:https://shirakawa-go.gr.jp/": {
-    "pageHash": "479cf57251a47d05da4ec1e5d304981e9fd5f92c8eec356c0f7374c86a0030ea",
+    "pageHash": "425dc01d57223207c6e1a37f8dc784bbe0a4d649d5faa0dc6584fa05a9d656b5",
     "ruleHash": "6e6d61fc01a5365a04c9590c9403bc2c4dc22548976b73372d9d6317805e3a7d",
     "extraction": {
       "ruleChanged": false,
@@ -52,9 +52,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "ライトアップイベント 普通車駐車場予約（第2回目 12/1～）は、完売しました。",
-      "summary": "The page reports that the second round of light-up parking reservations (from 12/1) has sold out but states no new release rule, so the current rule stands."
+      "summary": "The page only says the second round of light-up parking reservations (from 12/1) has sold out; it gives no new release rule, so nothing has changed."
     },
-    "answeredAt": "2026-12-27"
+    "answeredAt": "2026-12-28"
   },
   "kirby-cafe:https://kirbycafe.jp/cafe/": {
     "pageHash": "04a2ad883d917c991bb905a7628da555d42e277d2c9fcb672d9204f51f33e2b2",
@@ -114,23 +114,23 @@
     "answeredAt": "2026-12-17"
   },
   "kabukiza:https://www.kabuki-bito.jp/theaters/kabukiza/": {
-    "pageHash": "5a53078b5a13796832eda6aacdfbd2ff179ff3868ea8c16ff19af20fb8420fc8",
+    "pageHash": "0f4e819986885f7f364085a3923bc2c41486ba734b8ad7ed70f4c54faeefc5bd",
     "ruleHash": "47e2018630eea6d45bd090766d6b6106f68b69903967e4a6a86cf6ef1df1f748",
     "extraction": {
-      "ruleChanged": false,
-      "ruleType": "unknown",
-      "day": null,
+      "ruleChanged": true,
+      "ruleType": "monthly",
+      "day": 14,
       "time": null,
-      "monthsAhead": null,
+      "monthsAhead": 1,
       "windowStartDay": null,
       "days": null,
       "resultsDay": null,
       "paymentDay": null,
       "checkFromDaysBefore": null,
-      "evidenceQuote": "1月14日（木）チケット発売予定",
-      "summary": "No change: the page lists February 2027 tickets going on sale January 14 (no time given), matching the current rule, and January 2027 is already on sale."
+      "evidenceQuote": "2月14日（日）チケット発売予定",
+      "summary": "The page adds a sale date not in the current rule: the March 2027 program (March 5–22) goes on sale February 14, following the existing 14th-of-the-previous-month pattern; the page gives no opening time, and the January and February dates match the current rule."
     },
-    "answeredAt": "2026-12-26"
+    "answeredAt": "2026-12-28"
   },
   "kabukiza:https://www.kabukiweb.net/theatres/kabukiza/": {
     "pageHash": "26d5b7226487068eb2f89d0714a1992ed1bdcc936f4aa8a493f950477ed32b8d",
