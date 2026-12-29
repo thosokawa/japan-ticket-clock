@@ -57,7 +57,7 @@
     "answeredAt": "2026-12-28"
   },
   "kirby-cafe:https://kirbycafe.jp/cafe/": {
-    "pageHash": "04a2ad883d917c991bb905a7628da555d42e277d2c9fcb672d9204f51f33e2b2",
+    "pageHash": "0052b49bb9fab2cfe1ec08756c8021bbbeb746c1d6bb663d78c39cbc9a02f1b5",
     "ruleHash": "145d7ab043c8cbe98c7fa4b3f12429e43dff7d8d8c351db86f35c2720429619c",
     "extraction": {
       "ruleChanged": false,
@@ -71,9 +71,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "よりよいサービスのご提供とセキュリティ強化のため、2026年8月予約分（2026年7月10日予約受付開始）より、予約方法を変更させていただきます。",
-      "summary": "No change: the page shows reservations for a month opening on the 10th of the previous month (August bookings open July 10), which matches the current rule; the page gives no opening time."
+      "summary": "No change: the page shows August 2026 bookings opening on July 10, which matches the current rule (10th of the month, one month ahead); the page gives no opening time and only changes the booking method to require an account."
     },
-    "answeredAt": "2026-12-09"
+    "answeredAt": "2026-12-29"
   },
   "toyosu-tuna-auction:https://toyosu.jcdlotterysite.jp/index_en": {
     "pageHash": "1e3711c5bdb781fda47389e85fc610fa5d0d94d64cc79b649e20c3b5d15de122",
