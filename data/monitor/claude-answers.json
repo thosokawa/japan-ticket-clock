@@ -190,7 +190,7 @@
     "answeredAt": "2026-12-19"
   },
   "ghibli-museum:https://www.ghibli-museum.jp/en/tickets/": {
-    "pageHash": "700a3b0e8a00b5b00aa59084ea18c0e833677c293f4c7b04047ef0aa230bd049",
+    "pageHash": "a1f7e5d0cf7bc08bd981077b07cfd0b6530a8e08bc3643327e1862e0f30aab4f",
     "ruleHash": "cc264ac9f31e0c97813036612c22559147944389dd5c762ecb702402616f603e",
     "extraction": {
       "ruleChanged": false,
@@ -206,7 +206,7 @@
       "evidenceQuote": "Tickets become available for purchase at 10 a.m. (JST) on the 10th of each month for the subsequent month.",
       "summary": "No change: tickets still go on sale at 10:00 JST on the 10th of each month for the following month."
     },
-    "answeredAt": "2026-11-21"
+    "answeredAt": "2026-12-30"
   },
   "jr-east-train-reservation:https://www.jrhokkaido.co.jp/global/english/ticket/reservation/index.html": {
     "pageHash": "0f274c4911ffe5d2a26f9deb90192846de1bac9bb3b1d0499834f1da1b576021",
