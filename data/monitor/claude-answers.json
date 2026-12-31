@@ -114,7 +114,7 @@
     "answeredAt": "2026-12-17"
   },
   "kabukiza:https://www.kabuki-bito.jp/theaters/kabukiza/": {
-    "pageHash": "0f4e819986885f7f364085a3923bc2c41486ba734b8ad7ed70f4c54faeefc5bd",
+    "pageHash": "eb05f3b9725f6f27726d6d8cd32753861c3bf4e5d8d0207879a07764377f962f",
     "ruleHash": "47e2018630eea6d45bd090766d6b6106f68b69903967e4a6a86cf6ef1df1f748",
     "extraction": {
       "ruleChanged": true,
@@ -128,12 +128,12 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "2月14日（日）チケット発売予定",
-      "summary": "The page adds a sale date not in the current rule: the March 2027 program (March 5–22) goes on sale February 14, following the existing 14th-of-the-previous-month pattern; the page gives no opening time, and the January and February dates match the current rule."
+      "summary": "The page adds a new sale date not in the current rule: March 2027 program tickets (March 5–22, 2027) are scheduled to go on sale on February 14, 2027; no sale time is given, and the existing February sale date of January 14 is unchanged."
     },
-    "answeredAt": "2026-12-28"
+    "answeredAt": "2026-12-31"
   },
   "kabukiza:https://www.kabukiweb.net/theatres/kabukiza/": {
-    "pageHash": "26d5b7226487068eb2f89d0714a1992ed1bdcc936f4aa8a493f950477ed32b8d",
+    "pageHash": "a9d4023803eff08ea3d5980d7aff541ec921ba6fc99ddb1221eebae61fd9355a",
     "ruleHash": "47e2018630eea6d45bd090766d6b6106f68b69903967e4a6a86cf6ef1df1f748",
     "extraction": {
       "ruleChanged": false,
@@ -147,9 +147,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "On sale: from Jan 14 (Thu), 2027 10:00 AM(JST) 2027:01:14:10:00:00",
-      "summary": "The page's on-sale dates for the January 2027 program (Dec 14, 2026, 10:00 JST) and February 2027 program (Jan 14, 2027, 10:00 JST) match the current fixed dates, and no on-sale dates are listed yet for March 2027 or later, so there is no change."
+      "summary": "No change: the January 2027 (Dec 14) and February 2027 (Jan 14) sale dates at 10:00 JST match the current rule, and no sale dates are listed yet for March 2027 or later programs."
     },
-    "answeredAt": "2026-12-26"
+    "answeredAt": "2026-12-31"
   },
   "ghibli-park:https://ghibli-park.jp/en/ticket/": {
     "pageHash": "07ddea20dcf052628b36f2fadfe9acdd74d68cd4b9635d36c51b5d332918f515",
