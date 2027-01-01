@@ -76,7 +76,7 @@
     "answeredAt": "2026-12-29"
   },
   "toyosu-tuna-auction:https://toyosu.jcdlotterysite.jp/index_en": {
-    "pageHash": "1e3711c5bdb781fda47389e85fc610fa5d0d94d64cc79b649e20c3b5d15de122",
+    "pageHash": "4120a550c97aa911094e978d027f15634e822f2e17303ff2593d63eb8cb36a27",
     "ruleHash": "3c4d22bd48a718e76b6c558c93e2524d036801525db31b0f1aad06ecc530d347",
     "extraction": {
       "ruleChanged": false,
@@ -90,9 +90,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "",
-      "summary": "The page shows announcements and blank entry-period fields but states no specific release dates or rule, so no change can be confirmed."
+      "summary": "The page announces the February tour lottery but gives no entry period dates or times, so no release rule is stated and nothing changes."
     },
-    "answeredAt": "2026-12-23"
+    "answeredAt": "2027-01-01"
   },
   "nintendo-museum:https://museum.nintendo.com/en/guide/visit-flow/": {
     "pageHash": "6e3215a645a0796ca850cb5bef2d6e1bb8e19cca45c870adf2305c15bb025ad9",
@@ -228,7 +228,7 @@
     "answeredAt": "2026-12-01"
   },
   "kyoto-imperial-villas:https://kyoto-gosho.kunaicho.go.jp/shugakuin-rikyu/visit": {
-    "pageHash": "16a36d01939e907dea6af865c90e88225ba0352a2fdc74b68b5051ee6bcc2730",
+    "pageHash": "7f0428e8b9e4593b7bee023e75d48d7a2b1fb2673d05be194c9de7d3b70615dd",
     "ruleHash": "711e2065f9a7654e021c9ba83db49f2dbe60ba2c9eaef48789fcbbec77b9fd78",
     "extraction": {
       "ruleChanged": false,
@@ -242,12 +242,12 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "",
-      "summary": "The page shows only a calendar and links to the application guidelines, and states no release rule, so no change can be confirmed."
+      "summary": "The page shows only a visit calendar and links to the application guidelines and online booking, and does not state when reservations open, so no change is detected."
     },
-    "answeredAt": "2026-12-01"
+    "answeredAt": "2027-01-01"
   },
   "kyoto-imperial-villas:https://kyoto-gosho.kunaicho.go.jp/sento-gosho/visit": {
-    "pageHash": "3b531fdfa4895ac695f329609af78a42b6361889781f00c1d83bea9cdb8a249f",
+    "pageHash": "a357313211dfa6149f1fd7b8ba854f84f5cff28a2edef41278e130a3f96f141c",
     "ruleHash": "711e2065f9a7654e021c9ba83db49f2dbe60ba2c9eaef48789fcbbec77b9fd78",
     "extraction": {
       "ruleChanged": false,
@@ -261,9 +261,9 @@
       "paymentDay": null,
       "checkFromDaysBefore": null,
       "evidenceQuote": "",
-      "summary": "The page shows only a calendar and links to the application guidelines; it does not state when reservations open, so no change was detected."
+      "summary": "The page shows only a calendar and links to the application guidelines, with no release rule stated, so no change can be determined."
     },
-    "answeredAt": "2026-12-01"
+    "answeredAt": "2027-01-01"
   },
   "aoi-matsuri-seats:https://kyoto.travel/en/travel-inspiration/the-aoi-matsuri-festival-procession-sales-information-parade-viewing-seats/": {
     "pageHash": "3e68be99515b046442455743ad1409843f2c9b57b8649e15afc1af43ecdae8e4",
