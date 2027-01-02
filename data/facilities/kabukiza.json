@@ -24,37 +24,9 @@
     "https://www.kabukiweb.net/about/ticket/"
   ],
   "rule": {
-    "type": "fixed_dates",
-    "sales": [
-      {
-        "event": "November 2026 program",
-        "opensAt": "2026-10-14",
-        "time": "10:00",
-        "coversFrom": "2026-11-01",
-        "coversTo": "2026-11-25"
-      },
-      {
-        "event": "December 2026 program",
-        "opensAt": "2026-11-14",
-        "time": "10:00",
-        "coversFrom": "2026-12-02",
-        "coversTo": "2026-12-25"
-      },
-      {
-        "event": "January 2027 program",
-        "opensAt": "2026-12-14",
-        "time": "10:00",
-        "coversFrom": "2027-01-02",
-        "coversTo": "2027-01-26"
-      },
-      {
-        "event": "February 2027 program",
-        "opensAt": "2027-01-14",
-        "time": "10:00",
-        "coversFrom": "2027-02-02",
-        "coversTo": "2027-02-26"
-      }
-    ]
+    "type": "monthly",
+    "day": 14,
+    "monthsAhead": 1
   },
   "status": "official",
   "statusNote": "Sale dates are from Kabukiza's official program pages. The December and February pages give the date only; the 10:00 start comes from the official ticket page, which says online sales start at 10:00 on the first day. Single-act seat times are from the official program and news pages.",
@@ -103,8 +75,8 @@
   "sources": [
     {
       "url": "https://www.kabuki-bito.jp/theaters/kabukiza/",
-      "quote": "猿若祭二月大歌舞伎 2027年2月2日（火）～26日（金） 1月14日（木）チケット発売予定",
-      "checkedAt": "2026-12-09"
+      "quote": "2月14日（日）チケット発売予定",
+      "checkedAt": "2027-01-02"
     },
     {
       "url": "https://www.kabukiweb.net/theatres/kabukiza/",
@@ -114,11 +86,6 @@
     {
       "url": "https://www.kabukiweb.net/theatres/kabukiza/",
       "quote": "On sale: from Oct 14 (Wed), 2026 10:00 AM(JST)",
-      "checkedAt": "2026-10-17"
-    },
-    {
-      "url": "https://www.kabuki-bito.jp/theaters/kabukiza/",
-      "quote": "11月14日（土）チケット発売予定",
       "checkedAt": "2026-10-17"
     },
     {
@@ -142,5 +109,5 @@
       "checkedAt": "2026-10-17"
     }
   ],
-  "lastVerifiedAt": "2026-12-26T00:59:05.964Z"
+  "lastVerifiedAt": "2027-01-02T01:52:22.211Z"
 }
